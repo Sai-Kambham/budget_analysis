@@ -1,0 +1,11 @@
+/venv
+venv
+config.json
+.vscode/
+.idea/
+data/
+output/
+*.csv
+*.xlsx
+*.log
+*.pdf
